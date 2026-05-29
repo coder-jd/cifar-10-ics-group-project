@@ -1,0 +1,12 @@
+# Data and model files (too large for GitHub)
+data/
+cifar10_model.pth
+
+# Python
+venv/
+__pycache__/
+*.pyc
+.env
+
+# Generated images (optional - remove these lines if you want to keep them)
+*.png
